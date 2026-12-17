@@ -1,0 +1,14 @@
+38645599043239c0eb6db08a6504a92dcdc292200535f3e9339cd77c4443b842	worker.js	https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/worker.min.js
+45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91	eng.traineddata.gz	https://cdn.jsdelivr.net/npm/@tesseract.js-data/eng@1.0.0/4.0.0_best_int/eng.traineddata.gz
+775a35df6f2ae100e02609443e6bd5cafcd07983dd6175454ca4a432a7730687	tesseract-core-lstm.wasm.js	https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core-lstm.wasm.js
+10fff78484067759c43028a02a72d76d0b90eb17302bb23b58a9ec5410bc928b	tess.js	https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js
+9d7c43fb206dc9f48475228b46bf35f888fa9e6259da2e67d5a75c77049f2dc7	tesseract-core-simd-lstm.wasm.js	https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core-simd-lstm.wasm.js
+30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8	ort-wasm-simd-threaded.mjs	https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort-wasm-simd-threaded.mjs
+781056046c9ed77a15c94681605db6a0f62317c2e9cce6931c71da2478d4bc30	det.tar	https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_onnx_infer.tar
+b8a23f10c7de500891eb458a8adc9cc58ab7f242f08b7d149f5e9aea4ad5db7c	chi_sim.traineddata.gz	https://cdn.jsdelivr.net/npm/@tesseract.js-data/chi_sim@1.0.0/4.0.0_best_int/chi_sim.traineddata.gz
+19b46167b59efbef9cc3836264b0b657110833e4b1df84282004b8b3141c048d	cv.js	https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.10.0-release.1/dist/opencv.js
+a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c	clipper.js	https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js
+f7e792bc836f36e7ef895ad47c426d75b0b75b1650caa6d63fe9418441ffba8c	rec.tar	https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_rec_onnx_infer.tar
+6ef726f355b791129f7ddf3f62e7877a16b9b777abe87004b8ab306e6b9cf265	ort.mjs	https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.wasm.min.mjs
+16f210b939b359b6ec8dde581eb62c157185711dc7b719b33779c43db5c31a91	yaml.mjs	https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.mjs
+71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4	ort-wasm-simd-threaded.wasm	https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort-wasm-simd-threaded.wasm
